@@ -1,1 +1,1 @@
-Welcome to the sakuta_app wiki!
+[[React等View周りについて|React等View周りについて]]
