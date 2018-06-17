@@ -41,13 +41,3 @@ component/にReact.Componentを継承したコンポーネントを足してい�
 
 3. js/にコンパイルされたファイルができるので、使用したいhtmlでmain.jsを読み込む**type="module"にする**  
 `<script src="js/main.js" type="module"></script>`
-
-# CSS
-
-ほとんどReactで書くと思うので必要ないかもしれないですが、一応SASSを使います。  
-SASSは平たく言うとコンパイルしたらCSS作れる便利言語です。  
-文法はCSS+リッチな機能なのでほぼCSSです。
-
-## コンパイル
-
-`sass css/style.scss css/style.css`
